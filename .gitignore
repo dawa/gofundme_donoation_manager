@@ -1,0 +1,12 @@
+.env
+.claude/
+node_modules/
+__pycache__/
+.pytest_cache/
+.venv/
+.DS_Store
+CLAUDE.md
+test.*
+uv.lock
+infra/terraform/.terraform/
+infra/terraform/.terraform.lock.hcl

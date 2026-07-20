@@ -1,0 +1,9 @@
+Add Donor Janine $100
+Add Donor Greg $1000
+Add Fundraiser SaveTheDogs
+Add Fundraiser HelpTheKids
+Donate Greg SaveTheDogs $100
+Donate Greg HelpTheKids $200
+Donate Greg HelpTheKids $200 Captured
+Donate Janine SaveTheDogs $50 Captured
+Donate Janine HelpTheKids $5000
